@@ -36,7 +36,7 @@
     </Content>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Gitty" Version="2.0.2693.532" />
+    <PackageReference Include="Gitty" Version="2.0.2693.1165" />
     <PackageReference Include="NuGet.Packaging" Version="8.0.0" />
     <PackageReference Include="NuGet.Protocol" Version="8.0.0" />
     <PackageReference Include="Protch" Version="2.0.2693.540" />
