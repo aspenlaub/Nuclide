@@ -37,8 +37,8 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Gitty" Version="2.0.2694.1224" />
-    <PackageReference Include="NuGet.Packaging" Version="8.0.0" />
-    <PackageReference Include="NuGet.Protocol" Version="8.0.0" />
+    <PackageReference Include="NuGet.Packaging" Version="8.0.1" />
+    <PackageReference Include="NuGet.Protocol" Version="8.0.1" />
     <PackageReference Include="Protch" Version="2.0.2694.1263" />
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
   </ItemGroup>
